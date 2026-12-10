@@ -1,0 +1,29 @@
+{{- /* One collapsed entry for a whole series in a post list. Context: the series term page. */ -}}
+{{- $term := . }}
+{{- $items := $term.Pages.ByDate }}
+{{- $n := len $items }}
+{{- $first := index $items 0 }}
+{{- $latest := index $items (sub $n 1) }}
+{{- $fmt := default ":date_long" site.Params.DateFormat }}
+<article class="post-entry series-fold-entry">
+  <details class="series-fold">
+    <summary>
+      <header class="entry-header">
+        <h2 class="entry-hint-parent">{{ $term.Title }}<span class="series-fold-badge">{{ i18n "series_badge" (dict "Count" $n) }}</span></h2>
+      </header>
+      <div class="entry-content">
+        <p>{{ i18n "series_latest" }}{{ $latest.Title }}</p>
+      </div>
+      <footer class="entry-footer">
+        <span>{{ $first.Date | time.Format $fmt }} – {{ $latest.Date | time.Format $fmt }}</span>
+        <span class="series-fold-toggle"><span class="when-closed">{{ i18n "series_expand" (dict "Count" $n) }}</span><span class="when-open">{{ i18n "series_collapse" }}</span></span>
+      </footer>
+    </summary>
+    <ol class="series-fold-list">
+      {{- range $items }}
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a><span class="series-date">{{ .Date | time.Format "2006-01-02" }}</span></li>
+      {{- end }}
+    </ol>
+    <div class="series-fold-more"><a href="{{ $term.RelPermalink }}">{{ i18n "series_page" }} →</a></div>
+  </details>
+</article>

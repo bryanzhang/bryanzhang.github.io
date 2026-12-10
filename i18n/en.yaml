@@ -16,3 +16,13 @@
   translation: "Series: "
 - id: series_count
   translation: " ({{ .Count }} posts)"
+- id: series_badge
+  translation: "Series · {{ .Count }} posts"
+- id: series_latest
+  translation: "Latest: "
+- id: series_expand
+  translation: "Show all {{ .Count }}"
+- id: series_collapse
+  translation: "Hide"
+- id: series_page
+  translation: "Series page"

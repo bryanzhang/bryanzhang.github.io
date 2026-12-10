@@ -16,3 +16,13 @@
   translation: "系列："
 - id: series_count
   translation: "（共 {{ .Count }} 篇）"
+- id: series_badge
+  translation: "系列 · {{ .Count }} 篇"
+- id: series_latest
+  translation: "最新一篇："
+- id: series_expand
+  translation: "展开 {{ .Count }} 篇"
+- id: series_collapse
+  translation: "收起"
+- id: series_page
+  translation: "系列页"
