@@ -14,7 +14,7 @@ summary: "5000 万个 int 统计 256 个 bin，读 200 MB，是访存瓶颈。sh
 
 {{< series-nav >}}
 
-第十题是 Histogramming，这个系列的最后一篇。和前面几道小规模的题不同，这题的性能测试要读 200 MB，瓶颈终于落在了带宽上。前后 4 个版本，两个有用、两个没用，没用的那两个反而学到的更多。代码在 <https://github.com/bryanzhang/leetgpu-cuda/tree/main/histogramming>。
+第十题是 Histogramming，前十题的最后一篇。和前面几道小规模的题不同，这题的性能测试要读 200 MB，瓶颈终于落在了带宽上。前后 4 个版本，两个有用、两个没用，没用的那两个反而学到的更多。代码在 <https://github.com/bryanzhang/leetgpu-cuda/tree/main/histogramming>。
 
 ## 题目和上限
 
@@ -155,9 +155,9 @@ if (cuda::atomic_ref<unsigned, cuda::thread_scope_device>(g_done_blocks[idx])
 
 还没做的：把最终的跨步读取版 v2 提交到 LeetGPU；改正块间合并的内存序；试一下每个 warp 一份子直方图，看在偏斜输入下有没有变化。
 
-## 系列写完了
+## 前十题写完了
 
-十道题到这里都写完了。回头看，有几条在不同的题里反复出现：
+前十题到这里都写完了。回头看，有几条在不同的题里反复出现：
 
 - **小规模的题，瓶颈在发射和同步**（SwiGLU、Softmax、RMSNorm、前缀和），少一次发射、少几个寄存器常常不起作用；**大规模的题才看带宽和算力**（矩阵转置、直方图、INT4 矩阵乘）。
 - **“看起来该快”的改动，好几次实测都没有用**：SwiGLU 寄存器少了三成、前缀和少发一次 kernel、直方图的 warp 内聚合。每一次都是测了才知道。
