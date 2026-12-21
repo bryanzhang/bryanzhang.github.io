@@ -4,7 +4,8 @@ date: 2026-12-06T12:57:00+08:00
 migrated: 2026-12-09
 original:
   platform: 豆瓣
-  note: "原文是未公开的豆瓣日志；本文据此改写，补上了本地评测的数据、不同输入分布的对比和事后的复查。"
+  url: "https://www.douban.com/topic/507878180/"
+  note: "本文补充了本地评测的数据、不同输入分布的对比和事后的复查。"
 draft: false
 math: true
 series: ["LeetGPU CUDA 练习"]

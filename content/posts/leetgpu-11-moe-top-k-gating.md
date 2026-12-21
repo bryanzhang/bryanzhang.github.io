@@ -4,7 +4,8 @@ date: 2026-12-10T22:51:30+08:00
 migrated: 2026-12-21
 original:
   platform: 豆瓣
-  note: "本文改写自未公开的豆瓣日志，补充了本地计时、寄存器对照实验和对 v2 的代码复查。"
+  url: "https://www.douban.com/topic/508360530/"
+  note: "本文补充了本地计时、寄存器对照实验和对 v2 的代码复查。"
 draft: false
 series: ["LeetGPU CUDA 练习"]
 tags: ["CUDA", "LeetGPU", "性能优化", "kernel", "MoE", "Top-K"]
