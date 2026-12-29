@@ -67,15 +67,17 @@ languages:
     locale: zh-CN
     weight: 1
     params:
-      description: "搜索推荐工程 / AI Infra。实践只写带数据的东西，笔记记录日常阅读。"
+      description: "Junhao Zhang 的研究与工程笔记，涵盖大语言模型量化、搜索推荐和 AI 基础设施。"
       homeInfoParams:
         Title: "Bryanzhang's Notes"
         Content: |
-          **Junhao Zhang** · <johnhall@126.com>
+          **Junhao Zhang** · 独立研究者（中国） · <johnhall@126.com>
 
-          15 年搜索推荐工程与 AI Infra。
-          “实践”只写带数据和可复现命令的东西：推理引擎、调度、KV cache、性能分析；
-          “笔记”是 2019 年以来读论文、读源码的笔记。
+          我研究大语言模型的训练后量化与模型压缩。过去 15 年，我主要做搜索推荐和机器学习基础设施，曾在美团负责搜索架构，在途虎负责智能引擎团队。
+
+          [Iterative-GPTQ 预印本](/publications/iterative-gptq/) · [关于我](/about/)
+
+          [实践](/posts/)收录了实验数据和复现命令。[笔记](/notes/)记录了我从 2019 年至今读过的论文和源码。
     menus:
       main:
         - { identifier: posts, name: 实践, url: /posts/, weight: 10 }
@@ -89,15 +91,18 @@ languages:
     locale: en-US
     weight: 2
     params:
-      description: "Search/recsys engineering and AI infra. Only posts with data."
+      description: "Research and engineering notes by Junhao Zhang on LLM quantization, search, recommendation systems, and AI infrastructure."
       homeInfoParams:
         Title: "Bryanzhang's Notes"
         Content: |
-          **Junhao Zhang** · <johnhall@126.com>
+          **Junhao Zhang** · Independent Researcher, China · <johnhall@126.com>
 
-          15 years in search/recommendation engineering and AI infrastructure.
-          Posts only cover work with data and reproducible commands: inference engines, scheduling, KV cache, performance.
-          Notes are my reading notes on papers and source code since 2019 (in Chinese).
+          I study post-training quantization and model compression for large language models.
+          I've spent 15 years building search, recommendation, and ML systems, including leading search architecture at Meituan and the Intelligent Engine team at Tuhu.
+
+          [Iterative-GPTQ preprint](/publications/iterative-gptq/) · [About me](/en/about/)
+
+          [Posts](/en/posts/) include measurements and commands to reproduce the experiments. [Notes](/en/notes/) collect my reading notes on papers and source code since 2019, in Chinese.
     menus:
       main:
         - { identifier: posts, name: Posts, url: /en/posts/, weight: 10 }
