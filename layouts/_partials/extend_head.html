@@ -1,3 +1,6 @@
+{{- if hugo.IsMultilingual }}
+<script>{{ (resources.Get "js/language-preference.js").Content | safeJS }}</script>
+{{- end }}
 {{ if or .Params.math .Site.Params.math }}
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css" crossorigin="anonymous">
 <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js" crossorigin="anonymous"></script>
