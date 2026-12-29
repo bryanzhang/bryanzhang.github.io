@@ -1,0 +1,25 @@
+{{ define "main" }}
+<article class="paper paper-detail">
+  <header>
+    <p class="paper-meta"><a href="{{ .Parent.RelPermalink }}">{{ .Parent.Title }}</a> / Preprint v{{ .Params.version }}</p>
+    <h1 class="citation_title">{{ .Title }}</h1>
+    <p class="paper-author citation_author">{{ .Params.author }}</p>
+    <p class="paper-meta">{{ .Params.affiliation }} · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>
+    <div class="paper-links">
+      <a class="paper-pdf" href="{{ (.Resources.GetMatch "*.pdf").RelPermalink }}">Read PDF</a>
+      <a href="{{ .Params.code }}">GitHub</a>
+      <a href="#citation">Cite</a>
+      <a href="https://doi.org/{{ .Params.doi }}">DOI {{ .Params.doi }}</a>
+    </div>
+  </header>
+  <section id="abstract">
+    <h2>Abstract</h2>
+    {{ .Content }}
+  </section>
+  <section id="citation">
+    <h2>BibTeX</h2>
+    <a href="{{ (.Resources.GetMatch "*.bib").RelPermalink }}" download>Download .bib</a>
+    <pre><code>{{ (.Resources.GetMatch "*.bib").Content | strings.TrimSpace }}</code></pre>
+  </section>
+</article>
+{{ end }}

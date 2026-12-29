@@ -1,3 +1,13 @@
+{{- if and .IsPage (eq .Section "publications") }}
+<meta name="citation_title" content="{{ .Title }}">
+<meta name="citation_author" content="{{ .Params.author }}">
+<meta name="citation_publication_date" content="{{ .Date.Format "2006/01/02" }}">
+<meta name="citation_language" content="{{ .Lang }}">
+<meta name="citation_doi" content="{{ .Params.doi }}">
+<meta name="citation_abstract_html_url" content="{{ .Permalink }}">
+<meta name="citation_pdf_url" content="{{ (.Resources.GetMatch "*.pdf").Permalink }}">
+<link rel="alternate" type="application/pdf" href="{{ (.Resources.GetMatch "*.pdf").Permalink }}">
+{{- end }}
 {{- if hugo.IsMultilingual }}
 <script>{{ (resources.Get "js/language-preference.js").Content | safeJS }}</script>
 {{- end }}

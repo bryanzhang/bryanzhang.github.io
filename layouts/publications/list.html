@@ -1,0 +1,23 @@
+{{ define "main" }}
+<header class="page-header"><h1>{{ .Title }}</h1></header>
+{{- $zh := eq .Lang "zh" }}
+{{- /* Both languages link to the same English abstract and PDF. */}}
+{{- range hugo.Sites }}
+  {{- if eq .Language.Lang "en" }}
+    {{- range (where .RegularPages "Section" "publications").ByDate.Reverse }}
+    <article class="paper paper-entry">
+      <p class="paper-meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2006-01-02" }}</time> · {{ cond $zh "预印本" "Preprint" }} v{{ .Params.version }}</p>
+      <h2 lang="en"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+      <p class="paper-author">{{ .Params.author }}</p>
+      <p>{{ cond $zh .Params.summary_zh .Description }}</p>
+      <div class="paper-links">
+        <a class="paper-pdf" href="{{ (.Resources.GetMatch "*.pdf").RelPermalink }}">{{ cond $zh "全文 PDF" "Full PDF" }}</a>
+        <a href="{{ .RelPermalink }}">{{ cond $zh "摘要" "Abstract" }}</a>
+        <a href="{{ .Params.code }}">GitHub</a>
+        <a href="{{ (.Resources.GetMatch "*.bib").RelPermalink }}" download>BibTeX</a>
+      </div>
+    </article>
+    {{- end }}
+  {{- end }}
+{{- end }}
+{{ end }}
