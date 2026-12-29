@@ -1,13 +1,14 @@
 ---
 title: "About"
 summary: "About Bryanzhang"
+hideAuthor: true
 ShowToc: false
 ShowReadingTime: false
 ShowBreadCrumbs: false
 comments: false
 ---
 
-15 years in search/recommendation engineering and AI infrastructure.
+I'm **Junhao Zhang**. I've spent 15 years working on search, recommendation systems, and AI infrastructure.
 
 Current focus: inference and training infrastructure for recommendation and LLM systems.
 
@@ -20,5 +21,6 @@ This blog only carries posts with data and reproducible commands. Early posts we
 
 ## Contact
 
+- Email: <johnhall@126.com>
 - GitHub: [bryanzhang](https://github.com/bryanzhang)
 - LinkedIn: [junhao-zhang](https://www.linkedin.com/in/junhao-zhang-0b892436/)

@@ -1,13 +1,14 @@
 ---
 title: "关于"
 summary: "关于 Bryanzhang"
+hideAuthor: true
 ShowToc: false
 ShowReadingTime: false
 ShowBreadCrumbs: false
 comments: false
 ---
 
-15 年搜索推荐工程与 AI Infra 经验。
+我是 **Junhao Zhang**，有 15 年搜索推荐工程与 AI Infra 经验。
 
 当前方向：推荐 / LLM 推理与训练 infra。
 
@@ -20,5 +21,6 @@ comments: false
 
 ## 联系
 
+- 邮箱：<johnhall@126.com>
 - GitHub: [bryanzhang](https://github.com/bryanzhang)
 - LinkedIn: [junhao-zhang](https://www.linkedin.com/in/junhao-zhang-0b892436/)
